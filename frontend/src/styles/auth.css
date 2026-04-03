@@ -1,0 +1,254 @@
+/* src/styles/auth.css - Neon gym / AI mix theme */
+
+/* === Root Colors === */
+:root {
+  --bg: #0e1013;
+  --card: #0f1720;
+  --neon1: #6ee7ff;
+  --neon2: #a78bfa;
+  --muted: #9aa4b2;
+}
+
+/* === Global Body === */
+body, #root {
+  height: 100%;
+  background: var(--bg);
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #fff;
+  margin: 0;
+}
+
+/* === Navigation === */
+.fg-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 22px;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  backdrop-filter: blur(6px);
+}
+
+.fg-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.fg-logo {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--neon1), var(--neon2));
+  box-shadow: 0 6px 30px rgba(103, 232, 255, 0.08), inset 0 -4px 10px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.fg-title {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.6px;
+}
+
+.fg-sub {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.fg-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fg-btn {
+  background: linear-gradient(90deg, var(--neon1), var(--neon2));
+  color: #021;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(167,139,250,0.08);
+}
+
+.fg-btn.ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: var(--neon1);
+}
+
+.fg-welcome {
+  margin-right: 8px;
+  color: var(--muted);
+}
+
+/* === Landing Hero === */
+.fg-landing {
+  min-height: calc(100vh - 68px);
+  /* Remove background-image from CSS to avoid Webpack error */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(167,139,250,0.12), rgba(14,16,19,0.8));
+  mix-blend-mode: overlay;
+}
+
+.fg-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48px;
+}
+
+.fg-hero-left {
+  max-width: 640px;
+  color: #fff;
+}
+
+.fg-hero-title {
+  font-size: 48px;
+  margin: 0 0 12px;
+  letter-spacing: 1px;
+  text-shadow: 0 6px 30px rgba(0,0,0,0.6);
+}
+
+.fg-hero-sub {
+  color: var(--muted);
+  font-size: 16px;
+  margin: 0 0 20px;
+}
+
+.fg-hero-cta .fg-btn {
+  margin-right: 12px;
+}
+
+/* === Stat Card === */
+.fg-stat-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.05);
+  padding: 18px;
+  border-radius: 14px;
+  width: 220px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px dashed rgba(255,255,255,0.03);
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-value {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stat-num {
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--neon1);
+}
+
+/* === Auth Pages === */
+.fg-auth-page {
+  min-height: calc(100vh - 68px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(10,12,14,0.6), rgba(8,9,11,0.9));
+  padding: 40px;
+}
+
+.fg-auth-card {
+  width: 420px;
+  background: linear-gradient(180deg, rgba(14,17,21,0.9), rgba(10,12,14,0.85));
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(2,6,23,0.7);
+  text-align: left;
+}
+
+.fg-auth-card.neon {
+  border: 1px solid rgba(120,150,255,0.08);
+  box-shadow: 0 18px 40px rgba(120,150,255,0.06);
+}
+
+.fg-auth-card h2 {
+  margin-bottom: 6px;
+  font-size: 22px;
+}
+
+.muted {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.fg-form input,
+.fg-form select {
+  width: 100%;
+  padding: 12px 10px;
+  margin-bottom: 12px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 10px;
+  color: #fff;
+}
+
+.fg-form .two-col {
+  display: flex;
+  gap: 8px;
+}
+
+.fg-form .two-col input {
+  flex: 1;
+}
+
+.small {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 14px;
+}
+
+.link {
+  color: var(--neon1);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* === Responsive === */
+@media (max-width: 900px) {
+  .fg-hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 24px;
+  }
+
+  .fg-hero-right {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .fg-hero-left {
+    max-width: 100%;
+  }
+}

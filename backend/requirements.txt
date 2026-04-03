@@ -1,0 +1,15 @@
+flask
+flask-cors
+flask-bcrypt
+flask-jwt-extended
+sqlalchemy
+pymysql
+python-dotenv
+opencv-python
+mediapipe
+numpy
+Flask-SQLAlchemy
+Werkzeug
+torch
+
+

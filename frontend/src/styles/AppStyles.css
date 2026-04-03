@@ -1,0 +1,27 @@
+/* AppStyles.css - Global Styles */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0e1013;
+  color: #fff;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input, select {
+  font-family: inherit;
+  outline: none;
+}
+
+h2, h3 {
+  margin: 0;
+}
+
+p {
+  margin: 5px 0;
+}

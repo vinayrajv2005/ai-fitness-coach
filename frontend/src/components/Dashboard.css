@@ -1,0 +1,43 @@
+.dashboard-container {
+  padding: 20px 50px;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: #0e1013;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  padding: 8px 15px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.weight-log {
+  margin-top: 30px;
+}
+
+.weight-log table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.weight-log th, .weight-log td {
+  border: 1px solid #444;
+  padding: 10px;
+  text-align: center;
+}
+
+.weight-log th {
+  background: #28a745;
+  color: white;
+  font-weight: bold;
+}

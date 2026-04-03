@@ -1,0 +1,44 @@
+body {
+  background: #0e1013;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.auth-container, .dashboard-container {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+}
+
+.chart-card, .tracker-card, .badge-card {
+  margin: 20px;
+  background: #1c1f24;
+  padding: 20px;
+  border-radius: 12px;
+  width: 80%;
+}
+
+.badge {
+  background: gold;
+  color: black;
+  margin: 5px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  display: inline-block;
+}
